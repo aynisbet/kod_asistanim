@@ -1,1 +1,7 @@
-
+Akıllı baraj otomasyonu akış şeması, saatlik sensör verilerine göre baraj kapaklarının durumunu yöneten ve kritik sınır aşıldığında uyarı veren adımların görsel işleyişidir:
+1. Başlangıç ve Tanımlama (BAŞLA → saat = 1, su_seviyesi = 0): Algoritma başlatılır ve zaman sayacı 1. saatten başlayacak şekilde bellek değişkenleri sıfırlanır.
+2. Veri Girişi (Sensörden su_seviyesi OKU): O anki saate ait su yüksekliği bilgisi baraj sensöründen alınır.
+3. Karar ve Koşul Kontrolü (su_seviyesi > 50 ?): Okunan değerin 50 metre sınırını aşıp aşmadığı sorgulanır.
+4. Döngü Devamı (Hayır Kolu): Su seviyesi 50 metre veya altındaysa güvenli bölgede kalındığı için kapaklar kapalı tutulur, saat sayacı 1 artırılır (saat = saat + 1) ve okuma adımına geri dönülerek yeni saat beklenir.
+5. Döngünün Kırılması ve Çıktı (Evet Kolu): Su seviyesi 50 metreyi geçtiği an döngü sonlandırılır; sayaç artırılmadan o anki tahliye saati ve kritik su seviyesi ekrana yazdırılır.
+6. Sonlandırma (BİTİR): Uyarı mesajı verildikten sonra otomasyon süreci tamamlanır.
