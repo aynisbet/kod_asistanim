@@ -29,3 +29,9 @@ BAŞLA
   EKRANA YAZ: "Tahliye Saati: " + saat + ". saat"
   EKRANA YAZ: "Kritik Su Seviyesi: " + su_seviyesi + " m"
 BİTİR
+
+
+
+Ahilik kültüründeki ustaya saygı ve doğruluk ilkesinin modern yazılımdaki karşılığı olarak 
+belgenin en altına yararlandığınız kaynakları (örneğin ders kitabınızı) içeren kurumsal bir ## 
+Kaynakça bölümü ekleyip atıflarınızı tamamlayınız
